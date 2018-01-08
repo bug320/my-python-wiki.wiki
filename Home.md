@@ -1,3 +1,3 @@
 # Python
 ## python 基础
-## python pygame
+## [pygame](https://github.com/bug320/my-python-wiki/wiki/pygame)
